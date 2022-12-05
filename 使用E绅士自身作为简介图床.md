@@ -14,7 +14,7 @@
 
    **注意不要发布图库，不然就公开了。**
 
-1. 上传图片后，使用[标签翻译辅助工具](//github.com/EhTagTranslation/UserScripts/tree/master/Thumbnail)复制得到可用的缩略图连接（直接复制的不可以使用）。
+1. 上传图片后，使用[标签翻译辅助工具](https://github.com/EhTagTranslation/UserScripts/tree/master/Thumbnail)复制得到可用的缩略图连接（直接复制的不可以使用）。
 
    如果删除了图片或者更改了顺序，需要先按图中位置**3**的按钮，保存图片顺序后才能继续上传图片。
 
