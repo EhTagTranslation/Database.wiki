@@ -29,4 +29,4 @@
 本方法缺点：无法上传很小的图片，比如图标。
 
 参考资料：
-* [在E站/E绅士的评论区发图片的方法(图文教程)](https://acg18.moe/119845.html), [sdshdv](https://acg18.moe/author/sdshdv), 2017年10月11日
+* [在E站/E绅士的评论区发图片的方法(图文教程)](https://acg18.moe/119845.html), By [sdshdv](https://acg18.moe/author/sdshdv), 2017年10月11日
