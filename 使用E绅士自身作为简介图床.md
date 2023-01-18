@@ -18,15 +18,16 @@
 
    如果删除了图片或者更改了顺序，需要先按图中位置**3**的按钮，保存图片顺序后才能继续上传图片。
 
-   ![上传图片](doc-img/eh-ck-4-upload.png) 
+   ![上传图片](doc-img/eh-ck-4-upload.png)
 
    **注意不要发布图库，不然就公开了。**
 
-1. 下次可以通过图库列表进入图库继续增加图片  
+1. 下次可以通过图库列表进入图库继续增加图片
 
    ![图库列表](doc-img/eh-ck-5-list.png)
 
 本方法缺点：无法上传很小的图片，比如图标。
 
 参考资料：
-* [在E站/E绅士的评论区发图片的方法(图文教程)](https://acg18.moe/119845.html), By [sdshdv](https://acg18.moe/author/sdshdv), 2017年10月11日
+
+- [在 E 站/E 绅士的评论区发图片的方法(图文教程)](https://acg18.moe/119845.html), By [sdshdv](https://acg18.moe/author/sdshdv), 2017 年 10 月 11 日
